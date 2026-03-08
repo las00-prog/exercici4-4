@@ -1,0 +1,25 @@
+
+*{margin: 0;
+padding: 0;
+border-collapse: collapse;
+}
+
+h1{
+  text-align: center;
+}
+
+p{
+  text-align: center;
+  color: rgb(153, 255, 0);
+}
+
+.contenedor-grande{
+  display: block;
+  margin-inline: auto;
+  margin-top: 15%;
+}
+
+input{
+display: block;
+margin-inline:auto;
+}
